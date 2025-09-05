@@ -74,7 +74,7 @@
   let sendingmoney = new Bill(0, 0, 0, 0, 0, 0, 0);
 
   onMount(() => {
-    socket = new WebSocket("ws://localhost:10000"); //wss://blue-marble.onrender.com");
+    socket = new WebSocket("wss://blue-marble.onrender.com"); //ws://localhost:10000");
 
     socket.addEventListener("open", () => {
       socket.send(

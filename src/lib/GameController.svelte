@@ -13,7 +13,7 @@
   export let socket;
 
   onMount(() => {
-    socket = new WebSocket("ws://localhost:10000"); //wss://blue-marble.onrender.com");
+    socket = new WebSocket("wss://blue-marble.onrender.com"); //ws://localhost:10000"); //
   });
   let send = 0;
   let needmoney = "";
