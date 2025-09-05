@@ -4,7 +4,7 @@
 </script>
 
 <main>
-  <h1>부루마불 게임</h1>
+  <h1>부루마불 게임()</h1>
   <GameBoard rows={11} cols={11} {tiles} />
   <a href="/play/"><button id="playbt">PLAY!</button></a>
 </main>
