@@ -106,6 +106,7 @@
     }
     console.log(`GameController, Roger ${players[playerId]}`);
   }
+  //sdklfja;ksdfja;lskdjf
   function buyStructure(a) {
     needmoney = findhowmuch(players[playerId], a);
     if (
