@@ -7,16 +7,18 @@ function __memo(fn) {
 return {
 	appDir: "_app",
 	appPath: "_app",
-	assets: new Set(["favicon.png","robots.txt"]),
-	mimeTypes: {".png":"image/png",".txt":"text/plain"},
+	assets: new Set([".well-known/appspecific/com.chrome.devtools.json","favicon.png","robots.txt"]),
+	mimeTypes: {".json":"application/json",".png":"image/png",".txt":"text/plain"},
 	_: {
-		client: {"start":"_app/immutable/entry/start.BpsR6hAO.js","app":"_app/immutable/entry/app.BFYKHIzr.js","imports":["_app/immutable/entry/start.BpsR6hAO.js","_app/immutable/chunks/entry.BHvOOvTO.js","_app/immutable/chunks/scheduler.BCRSdwSa.js","_app/immutable/entry/app.BFYKHIzr.js","_app/immutable/chunks/scheduler.BCRSdwSa.js","_app/immutable/chunks/index.BFzVNqAT.js"],"stylesheets":[],"fonts":[],"uses_env_dynamic_public":false},
+		client: {"start":"_app/immutable/entry/start.DWoxiv6z.js","app":"_app/immutable/entry/app.DoI-dy62.js","imports":["_app/immutable/entry/start.DWoxiv6z.js","_app/immutable/chunks/entry.D0W8PJwP.js","_app/immutable/chunks/scheduler.BvLojk_z.js","_app/immutable/entry/app.DoI-dy62.js","_app/immutable/chunks/scheduler.BvLojk_z.js","_app/immutable/chunks/index.D6d99cBp.js"],"stylesheets":[],"fonts":[],"uses_env_dynamic_public":false},
 		nodes: [
-			__memo(() => import('./chunks/0-BNRx8BeJ.js')),
-			__memo(() => import('./chunks/1-CayEZda4.js')),
-			__memo(() => import('./chunks/2-Kt2uOFDJ.js')),
-			__memo(() => import('./chunks/4-9xLxoG2d.js')),
-			__memo(() => import('./chunks/5-tAvCVIrX.js'))
+			__memo(() => import('./chunks/0-DuMNZGyv.js')),
+			__memo(() => import('./chunks/1-tjk13vQS.js')),
+			__memo(() => import('./chunks/2-BYmXKkpL.js')),
+			__memo(() => import('./chunks/4-0J5cJT21.js')),
+			__memo(() => import('./chunks/5-8LO0NMAr.js')),
+			__memo(() => import('./chunks/6-xwhmSYul.js')),
+			__memo(() => import('./chunks/7-6GsYJ1Yv.js'))
 		],
 		routes: [
 			{
@@ -34,10 +36,24 @@ return {
 				endpoint: null
 			},
 			{
-				id: "/play/[playerId]",
+				id: "/play/[roomcode]",
 				pattern: /^\/play\/([^/]+?)\/?$/,
-				params: [{"name":"playerId","optional":false,"rest":false,"chained":false}],
+				params: [{"name":"roomcode","optional":false,"rest":false,"chained":false}],
 				page: { layouts: [0,], errors: [1,], leaf: 4 },
+				endpoint: null
+			},
+			{
+				id: "/play/[roomcode]/start",
+				pattern: /^\/play\/([^/]+?)\/start\/?$/,
+				params: [{"name":"roomcode","optional":false,"rest":false,"chained":false}],
+				page: { layouts: [0,], errors: [1,], leaf: 5 },
+				endpoint: null
+			},
+			{
+				id: "/play/[roomcode]/start/[playerId]",
+				pattern: /^\/play\/([^/]+?)\/start\/([^/]+?)\/?$/,
+				params: [{"name":"roomcode","optional":false,"rest":false,"chained":false},{"name":"playerId","optional":false,"rest":false,"chained":false}],
+				page: { layouts: [0,], errors: [1,], leaf: 6 },
 				endpoint: null
 			}
 		],

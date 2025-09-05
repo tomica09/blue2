@@ -31,6 +31,14 @@
     "file": "chunks/prod-ssr.js",
     "name": "prod-ssr"
   },
+  "_stores.js": {
+    "file": "chunks/stores.js",
+    "name": "stores",
+    "imports": [
+      "_hooks.server.js",
+      "_exports.js"
+    ]
+  },
   "_tiles.js": {
     "file": "chunks/tiles.js",
     "name": "tiles",
@@ -38,7 +46,7 @@
       "_hooks.server.js"
     ],
     "css": [
-      "_app/immutable/assets/tiles.DlhTO_wU.css"
+      "_app/immutable/assets/tiles.D0GVRDNh.css"
     ]
   },
   "node_modules/@sveltejs/kit/src/runtime/components/layout.svelte": {
@@ -109,26 +117,57 @@
     "isEntry": true,
     "imports": [
       "_hooks.server.js"
-    ],
-    "css": [
-      "_app/immutable/assets/_page.BfIMEMGy.css"
     ]
   },
-  "src/routes/play/[playerId]/+page.js": {
-    "file": "entries/pages/play/_playerId_/_page.js",
-    "name": "entries/pages/play/_playerId_/_page",
-    "src": "src/routes/play/[playerId]/+page.js",
+  "src/routes/play/[roomcode]/+page.js": {
+    "file": "entries/pages/play/_roomcode_/_page.js",
+    "name": "entries/pages/play/_roomcode_/_page",
+    "src": "src/routes/play/[roomcode]/+page.js",
     "isEntry": true
   },
-  "src/routes/play/[playerId]/+page.svelte": {
-    "file": "entries/pages/play/_playerId_/_page.svelte.js",
-    "name": "entries/pages/play/_playerId_/_page.svelte",
-    "src": "src/routes/play/[playerId]/+page.svelte",
+  "src/routes/play/[roomcode]/+page.svelte": {
+    "file": "entries/pages/play/_roomcode_/_page.svelte.js",
+    "name": "entries/pages/play/_roomcode_/_page.svelte",
+    "src": "src/routes/play/[roomcode]/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_hooks.server.js"
+    ]
+  },
+  "src/routes/play/[roomcode]/start/+page.js": {
+    "file": "entries/pages/play/_roomcode_/start/_page.js",
+    "name": "entries/pages/play/_roomcode_/start/_page",
+    "src": "src/routes/play/[roomcode]/start/+page.js",
+    "isEntry": true
+  },
+  "src/routes/play/[roomcode]/start/+page.svelte": {
+    "file": "entries/pages/play/_roomcode_/start/_page.svelte.js",
+    "name": "entries/pages/play/_roomcode_/start/_page.svelte",
+    "src": "src/routes/play/[roomcode]/start/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_hooks.server.js",
+      "_stores.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.Ljz7rhct.css"
+    ]
+  },
+  "src/routes/play/[roomcode]/start/[playerId]/+page.js": {
+    "file": "entries/pages/play/_roomcode_/start/_playerId_/_page.js",
+    "name": "entries/pages/play/_roomcode_/start/_playerId_/_page",
+    "src": "src/routes/play/[roomcode]/start/[playerId]/+page.js",
+    "isEntry": true
+  },
+  "src/routes/play/[roomcode]/start/[playerId]/+page.svelte": {
+    "file": "entries/pages/play/_roomcode_/start/_playerId_/_page.svelte.js",
+    "name": "entries/pages/play/_roomcode_/start/_playerId_/_page.svelte",
+    "src": "src/routes/play/[roomcode]/start/[playerId]/+page.svelte",
     "isEntry": true,
     "imports": [
       "_hooks.server.js",
       "_tiles.js",
-      "_exports.js"
+      "_stores.js"
     ],
     "css": [
       "_app/immutable/assets/_page.CJN5ELGd.css"

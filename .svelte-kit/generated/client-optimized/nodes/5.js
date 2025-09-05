@@ -1,3 +1,3 @@
-import * as universal from "../../../../src/routes/play/[playerId]/+page.js";
+import * as universal from "../../../../src/routes/play/[roomcode]/+page.js";
 export { universal };
-export { default as component } from "../../../../src/routes/play/[playerId]/+page.svelte";
+export { default as component } from "../../../../src/routes/play/[roomcode]/+page.svelte";

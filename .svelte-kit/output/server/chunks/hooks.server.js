@@ -118,7 +118,7 @@ const hooks_server = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.define
 }, Symbol.toStringTag, { value: "Module" }));
 export {
   each as a,
-  subscribe as b,
+  setContext as b,
   create_ssr_component as c,
   safe_not_equal as d,
   escape as e,
@@ -126,6 +126,6 @@ export {
   hooks_server as h,
   missing_component as m,
   noop as n,
-  setContext as s,
+  subscribe as s,
   validate_component as v
 };

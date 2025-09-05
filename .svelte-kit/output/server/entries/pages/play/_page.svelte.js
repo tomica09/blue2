@@ -1,11 +1,16 @@
-import { c as create_ssr_component } from "../../../chunks/hooks.server.js";
-const css = {
-  code: "button.svelte-biu21c{width:5cm;height:2cm;margin-left:auto;margin-right:auto}",
-  map: '{"version":3,"file":"+page.svelte","sources":["+page.svelte"],"sourcesContent":["<main>\\n    <a href=\\"/play/1\\"><button>Player1</button></a>\\n    <a href=\\"/play/2\\"><button>Player2</button></a>\\n    <a href=\\"/play/3\\"><button>Player3</button></a>\\n    <a href=\\"/play/4\\"><button>Player4</button></a>\\n</main>\\n\\n<style>\\n    button {\\n        width : 5cm;\\n        height: 2cm;\\n        margin-left:auto;\\n        margin-right: auto;\\n    }\\n</style>"],"names":[],"mappings":"AAQI,oBAAO,CACH,KAAK,CAAG,GAAG,CACX,MAAM,CAAE,GAAG,CACX,YAAY,IAAI,CAChB,YAAY,CAAE,IAClB"}'
-};
+import { c as create_ssr_component, e as escape } from "../../../chunks/hooks.server.js";
+function getRandomLetters() {
+  const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
+  let result = "";
+  for (let i = 0; i < 4; i++) {
+    result += letters[Math.floor(Math.random() * letters.length)];
+  }
+  return result;
+}
 const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
-  $$result.css.add(css);
-  return `<main data-svelte-h="svelte-1yy49ww"><a href="/play/1"><button class="svelte-biu21c">Player1</button></a> <a href="/play/2"><button class="svelte-biu21c">Player2</button></a> <a href="/play/3"><button class="svelte-biu21c">Player3</button></a> <a href="/play/4"><button class="svelte-biu21c">Player4</button></a> </main>`;
+  let a = "";
+  a = getRandomLetters();
+  return `<main data-svelte-h="svelte-5qddw9"><h1>게임 방을 선택하세요</h1></main> <a href="${"/play/" + escape(a, true) + "/start"}"><button data-svelte-h="svelte-19cucoo">랜덤 생성</button></a> ${`<form data-svelte-h="svelte-1may1fx">방번호 입력 <input type="text" name="number"> <button type="submit">완료</button></form>`}`;
 });
 export {
   Page as default
